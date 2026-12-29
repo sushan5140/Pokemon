@@ -4,7 +4,7 @@
 
 ## Start here
 
-**Latest sealed checkpoint:** AI24 · 29 December 2026.
+**Latest sealed checkpoint:** AI25 · 29 December 2026.
 
 For authorized research sessions, retrieve the named artifacts from the owner's ChatGPT Library (search exact filenames). The files remain private. Repository access does not grant access to those files. If the current session cannot access the Library, request the necessary private handoff rather than guessing results or using public substitutes.
 
@@ -16,6 +16,7 @@ For authorized research sessions, retrieve the named artifacts from the owner's 
 | AI22 | `POKEMON_AI22_SANITIZED_RESULTS.zip`, `AI22_REPORT_FOR_ASTRA.md`, detached checksum |
 | AI23 | `POKEMON_AI23_SANITIZED_RESULTS.zip`, `AI23_REPORT_FOR_ASTRA.md`, detached checksum |
 | AI24 | `POKEMON_AI24_SANITIZED_RESULTS.zip`, `AI24_REPORT_FOR_ASTRA.md`, detached checksum |
+| AI25 | `POKEMON_AI25_SANITIZED_RESULTS.zip`, `AI25_REPORT_FOR_ASTRA.md`, `POKEMON_AI25_SANITIZED_RESULTS.zip.sha256` |
 | AI23 retrospective | `AI23_RETROSPECTIVE.json`, `AI23_RETROSPECTIVE.json.sha256` |
 
 ## Continuation protocol
@@ -29,3 +30,4 @@ For authorized research sessions, retrieve the named artifacts from the owner's 
 ## Changelog
 
 - 2026-12-29 — Index initialized through AI24, including the separate AI23 retrospective.
+- 2026-12-29 — AI25 checkpoint indexed; artifacts remain private.
